@@ -18,7 +18,7 @@
     <PackageVersion Include="System.Reflection.Metadata" Version="11.0.1" />
     <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
     <PackageVersion Include="Verify.TUnit" Version="33.9.4" />
-    <PackageVersion Include="TUnit" Version="1.95.3" />
+    <PackageVersion Include="TUnit" Version="1.95.4" />
     <PackageVersion Include="Verify.XunitV3" Version="33.9.4" />
     <PackageVersion Include="xunit.v3" Version="4.0.4" />
     <PackageVersion Include="Argon" Version="0.41.0" />
